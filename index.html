@@ -1,48 +1,192 @@
-TORY GOLF ACADEMY
-ABOUT
-LESSONS
-REGISTER
-GOLF COACHING · CONFIDENCE · COMMUNITY
-Play with confidence. Love the game.
-Build your skills, grow your confidence and enjoy every round. Find a welcoming way to learn golf, whether you're picking up a club for the first time or ready to sharpen your game.
-Explore lessons Register your interest
-WELCOME TO THE ACADEMY
-Your golf journey starts here.
-Tory Golf Academy is designed around practical learning, steady progress and a genuine love of the game. Choose the lesson format that suits your goals and experience level.
-From learning the basics to refining your swing, each step is about helping you feel more comfortable and capable on the course.
-Get started
 
-WAYS TO LEARN
-Find the lesson that fits you.
-Choose a starting point. You can tell us what you are looking for in the registration form.
-01 / START HERE
-Beginner lessons
-Learn the fundamentals, understand your clubs and build confidence at your own pace.
-02 / BUILD SKILLS
-Private coaching
-One-to-one sessions focused on your swing, short game and personal goals.
-03 / LEARN TOGETHER
-Group experiences
-Friendly group sessions that make practice social, supportive and enjoyable.
-MAKE YOUR NEXT MOVE
-Ready to get out on the course?
-Tell us a little about your goals and the type of coaching you are interested in. We can follow up with lesson availability and next steps.
-Register your interest
-REGISTRATION
-Let's get you started.
-Complete the form to register your interest in golf lessons. Select whether you are interested in a free introductory option or paid coaching.
-Lesson prices, schedules and payment details can be added once they are confirmed.
-Full name
-Email address
-Lesson type
-Choose a lessonBeginner lessonsPrivate coachingGroup experiences
-Preferred arrangement
-Choose an optionFree introductory optionPaid lessonsI'd like more information
-Golf experience (optional)
-New to golfBeginnerSome experienceExperienced player
-Anything you'd like us to know? (optional)
-Prepare registration
-This is a front-end preview. Registration details are not transmitted or stored yet. Connect a verified email/form service before publishing this as a live registration system.
-Tory Golf Academy
-Golf coaching · Confidence · Community
-Website preview. Add verified contact details, confirmed lesson pricing and a registration delivery service before accepting live registrations or payments.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tory Golf Academy</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f8f7f0;color:#25332a;line-height:1.6}
+header{background:#102719;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:22px;font-weight:bold}
+.logo span{color:#d6b66b}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{min-height:550px;padding:100px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(9,32,18,.9),rgba(9,32,18,.35)),url('https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}
+.hero h1{font-size:clamp(40px,7vw,68px);line-height:1.1;margin-bottom:22px}
+.hero h1 span{color:#d6b66b}
+.hero p{font-size:18px;margin-bottom:30px}
+.btn{display:inline-block;background:#d6b66b;color:#102719;padding:14px 25px;border:0;border-radius:5px;text-decoration:none;font-weight:bold;cursor:pointer}
+section{padding:75px 8%}
+.title{text-align:center;margin-bottom:40px}
+.title h2{font-size:34px;color:#102719}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img,.lesson-card img{width:100%;object-fit:cover;border-radius:10px}
+.about img{height:340px}
+.about h2{font-size:35px;color:#102719;margin-bottom:15px}
+.about p{margin-bottom:15px}
+.lessons{background:#edf1e9}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.lesson-card{background:white;border-radius:10px;overflow:hidden}
+.lesson-card img{height:210px;border-radius:0}
+.lesson-card div{padding:22px}
+.lesson-card h3{color:#102719;margin-bottom:10px}
+.benefits{background:#102719;color:white;text-align:center}
+.benefits .title h2{color:white}
+.benefits .grid h3{color:#d6b66b;margin-bottom:10px}
+.form-container{max-width:650px;margin:auto;background:white;padding:30px;border-radius:12px;box-shadow:0 5px 25px #00000010}
+.form-container h3{font-size:24px;color:#102719}
+label{display:block;font-weight:bold;margin:15px 0 6px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd4cb;border-radius:5px;font-size:16px}
+.form-container button{width:100%;margin-top:22px;font-size:16px}
+#message{display:none;margin-top:15px;color:#102719;font-weight:bold}
+footer{background:#091a10;color:white;text-align:center;padding:35px}
+footer span{color:#d6b66b}
+@media(max-width:800px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.about,.grid{grid-template-columns:1fr}
+section{padding:55px 7%}
+.hero{padding:75px 7%;min-height:480px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">TORY <span>GOLF ACADEMY</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#lessons">Lessons</a>
+<a href="#register">Register</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Play With <span>Confidence.</span></h1>
+<p>Discover your potential, improve your golf skills and enjoy every moment of the game. Your golf journey starts here.</p>
+<a class="btn" href="#register">Start Your Journey</a>
+</div>
+</section>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1587174486073-ae5e5cff23aa?auto=format&fit=crop&w=1000&q=85" alt="Golf course">
+<div>
+<h2>Welcome to Tory Golf Academy</h2>
+<p>We believe golf is more than a sport. It is an opportunity to build confidence, develop discipline and create lasting connections.</p>
+<p>Whether you are picking up a golf club for the first time or looking to improve your existing skills, we welcome you.</p>
+<p>Our goal is to make learning golf enjoyable, accessible and rewarding.</p>
+<a class="btn" href="#lessons">Explore Lessons</a>
+</div>
+</div>
+</section>
+
+<section class="lessons" id="lessons">
+<div class="title">
+<h2>Ways to Learn</h2>
+<p>Find the lesson that fits your journey.</p>
+</div>
+<div class="grid">
+<div class="lesson-card">
+<img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=85" alt="Beginner golf">
+<div><h3>Beginner Lessons</h3><p>Learn the fundamentals, understand the game and build confidence from the beginning.</p></div>
+</div>
+<div class="lesson-card">
+<img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&w=900&q=85" alt="Golf coaching">
+<div><h3>Intermediate Coaching</h3><p>Improve your swing, accuracy, technique and overall performance.</p></div>
+</div>
+<div class="lesson-card">
+<img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=900&q=85" alt="Golf course">
+<div><h3>Advanced Development</h3><p>Refine your skills, develop better strategies and take your game to another level.</p></div>
+</div>
+</div>
+</section>
+
+<section class="benefits">
+<div class="title">
+<h2>More Than Just Golf</h2>
+<p>Grow your game. Grow yourself.</p>
+</div>
+<div class="grid">
+<div><h3>Confidence</h3><p>Develop confidence both on and off the course.</p></div>
+<div><h3>Skills</h3><p>Learn practical techniques and improve your game.</p></div>
+<div><h3>Community</h3><p>Connect with people who share your passion for golf.</p></div>
+</div>
+</section>
+
+<section id="register">
+<div class="title">
+<h2>Join Tory Golf Academy</h2>
+<p>Your journey begins with registration.</p>
+</div>
+<div class="form-container">
+<h3>Student Registration</h3>
+<form id="registrationForm">
+<label for="name">Full Name</label>
+<input id="name" name="name" type="text" placeholder="Enter your full name" required>
+
+<label for="email">Email Address</label>
+<input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+<label for="phone">Phone Number</label>
+<input id="phone" name="phone" type="tel" placeholder="Enter your phone number" required>
+
+<label for="level">Golf Experience</label>
+<select id="level" name="level" required>
+<option value="">Choose your level</option>
+<option>Complete Beginner</option>
+<option>Intermediate</option>
+<option>Advanced</option>
+</select>
+
+<label for="lesson">Choose Your Lesson</label>
+<select id="lesson" name="lesson" required>
+<option value="">Select a lesson</option>
+<option>Beginner Lessons</option>
+<option>Intermediate Coaching</option>
+<option>Advanced Development</option>
+</select>
+
+<label for="payment">Registration Option</label>
+<select id="payment" name="payment" required>
+<option value="">Choose an option</option>
+<option>Free Registration</option>
+<option>Paid Lessons</option>
+</select>
+
+<label for="goals">Tell Us About Your Goals</label>
+<textarea id="goals" name="goals" rows="4" placeholder="What would you like to achieve?"></textarea>
+
+<button class="btn" type="submit">Submit Registration</button>
+<p id="message" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="logo">TORY <span>GOLF ACADEMY</span></div>
+<p>Play with confidence. Love the game.</p>
+<p>Building skills, confidence and community.</p>
+<p>© 2026 Tory Golf Academy. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit",function(event){
+event.preventDefault();
+const message=document.getElementById("message");
+message.textContent="Thank you for your interest in Tory Golf Academy! Your form has been completed. Email registration will be activated when the academy email system is connected.";
+message.style.display="block";
+this.reset();
+});
+</script>
+
+</body>
+</html>
